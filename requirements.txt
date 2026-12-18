@@ -1,0 +1,25 @@
+# Backend
+fastapi
+uvicorn[standard]
+httpx
+
+# Frontend
+streamlit
+
+# Agent
+langgraph
+
+# External LLM - Google Gemini
+google-genai
+
+# Secure Sandbox
+docker
+
+# Configuration
+pydantic
+pydantic-settings
+python-dotenv
+requests
+
+# Testing
+pytest

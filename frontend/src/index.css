@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #05070e;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(139, 92, 246, 0.16), transparent),
+      radial-gradient(ellipse 60% 40% at 85% 10%, rgba(16, 185, 129, 0.1), transparent),
+      radial-gradient(ellipse 50% 40% at 10% 90%, rgba(168, 85, 247, 0.08), transparent);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .lab-glass {
+    @apply bg-[#0b101d]/80 backdrop-blur-xl border border-slate-800/80 shadow-xl;
+  }
+
+  .lab-card {
+    @apply relative bg-[#0b101d]/85 backdrop-blur-xl border border-slate-800/90 rounded-2xl transition-all duration-300;
+  }
+
+  .lab-card-brutal {
+    @apply relative bg-[#0b101d]/90 backdrop-blur-xl border border-slate-700/80 rounded-xl shadow-[4px_4px_0px_0px_rgba(16,185,129,0.18)];
+  }
+
+  .lab-grid-bg {
+    background-size: 36px 36px;
+    background-image:
+      linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+  }
+
+  .lab-input {
+    @apply w-full bg-[#060913]/90 border border-slate-700/80 rounded-xl px-4 py-2.5 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-400/70 focus:ring-2 focus:ring-emerald-500/20 transition-all;
+  }
+
+  .lab-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-medium text-sm bg-gradient-to-r from-emerald-500 to-teal-400 text-slate-950 hover:from-emerald-400 hover:to-teal-300 active:scale-[0.99] transition-all shadow-glow-emerald disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .lab-btn-violet {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-medium text-sm bg-gradient-to-r from-violet-600 to-purple-500 text-white hover:from-violet-500 hover:to-purple-400 active:scale-[0.99] transition-all shadow-glow-violet disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .lab-btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-xl font-medium text-sm bg-slate-900/70 border border-slate-700/80 text-slate-200 hover:border-slate-500 hover:bg-slate-800/80 active:scale-[0.99] transition-all disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+}
+
+/* Custom thin futuristic scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(11, 16, 29, 0.6);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.45);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 185, 129, 0.55);
+}

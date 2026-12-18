@@ -1,0 +1,24 @@
+
+# Frontend dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Python environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+.env.*
+
+# Keep example environment file
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Editor files
+.vscode/
